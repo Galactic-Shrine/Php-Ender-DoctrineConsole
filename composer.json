@@ -1,0 +1,22 @@
+{
+  "name": "ender/doctrine-console",
+  "description": "Optional Ender DoctrineConsole integration.",
+  "type": "library",
+  "license": "BSD-3-Clause",
+  "require": {
+    "php": "^8.4",
+    "ender/console": "^0.1",
+    "ender/doctrine-migrations": "^0.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "GalacticShrine\\Ender\\DoctrineConsole\\": "src/"
+    }
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^13.4"
+  },
+  "scripts": {
+    "test": "@php vendor/bin/phpunit --configuration phpunit.xml"
+  }
+}
