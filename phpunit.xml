@@ -1,0 +1,1 @@
+<phpunit bootstrap="vendor/autoload.php" failOnWarning="true" failOnRisky="true"><testsuites><testsuite name="DoctrineConsole"><directory>tests</directory></testsuite></testsuites></phpunit>
