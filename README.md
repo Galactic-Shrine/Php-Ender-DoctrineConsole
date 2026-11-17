@@ -35,4 +35,4 @@ Utiliser une connexion dédiée en autocommit, sans transaction DBAL ou PDO acti
 
 Les migrations de schéma Ender héritent de SchemaMigration : rollback transactionnel SQLite testé ; les DDL MySQL valident implicitement et peuvent laisser un état partiel en cas d'échec. Aucun verrou distribué n'est fourni : sérialiser les migrations dans le processus de déploiement.
 
-[Démo console](../Php-Ender-DemoSQLite/README.md). Les tests couvrent aide sans exécution, validation des arguments, status/plan sans DDL, montées/descentes répétées, échec SQLite, transactions externes et MySQL réel.
+[Démo console](<../『Aide』 Demo/Php-Ender-DemoSQLite/README.md>). Les tests couvrent aide sans exécution, validation des arguments, status/plan sans DDL, montées/descentes répétées, échec SQLite, transactions externes et MySQL réel.
