@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "ยังไม่รองรับการกระทําการอพยพ",
+  "ender.doctrine.migration_connection_invalid": "การปรับเทียบข้อมูลต้องการการเชื่อมต่ออิสระโดยไม่มีปฏิบัติการใด ๆ",
+  "ender.doctrine.migration_service_invalid": "บริการย้ายถิ่นไม่ว่าง"
+}

@@ -1,0 +1,3 @@
+ender.doctrine.migration_action_invalid: "Migrācijas darbība netiek atbalstīta."
+ender.doctrine.migration_connection_invalid: "Migrācijai nepieciešams neatkarīgs savienojums bez aktīvas darbības."
+ender.doctrine.migration_service_invalid: "Migrācijas pakalpojums nav pieejams."

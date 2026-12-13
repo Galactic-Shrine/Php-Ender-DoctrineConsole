@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ast" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.doctrine.migration_action_invalid" xml:space="preserve"><source>The migration action is not supported.</source><target>La acción migratoria nun se apoya.</target></trans-unit>
+      <trans-unit id="ender.doctrine.migration_connection_invalid" xml:space="preserve"><source>Migrations require an independent connection with no active operation.</source><target>Les migraciones requieren una conexión independiente con una operación activa.</target></trans-unit>
+      <trans-unit id="ender.doctrine.migration_service_invalid" xml:space="preserve"><source>The migration service is unavailable.</source><target>El Serviciu de Migración nun ye disponible.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

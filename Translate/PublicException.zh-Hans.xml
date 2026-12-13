@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">移徙行动没有得到支持。</text>
+  <text key="ender.doctrine.migration_connection_invalid">移徙需要独立联系,没有主动行动。</text>
+  <text key="ender.doctrine.migration_service_invalid">移民服务不到位。</text>
+</translations>

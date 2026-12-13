@@ -1,0 +1,3 @@
+ender.doctrine.migration_action_invalid: "مهاجرن جي عمل جي مدد نه ڪئي وئي."
+ender.doctrine.migration_connection_invalid: "مهاجرن کي مستقل رابط جي ضرورت آهي ۽ فعال عمل نه آهي."
+ender.doctrine.migration_service_invalid: "مهاجرن جي خدمت نه آهي."

@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "Migrationsåtgärden stöds inte.",
+  "ender.doctrine.migration_connection_invalid": "Migrationer kräver en oberoende koppling utan aktiv drift.",
+  "ender.doctrine.migration_service_invalid": "Migrationstjänsten är inte tillgänglig."
+}

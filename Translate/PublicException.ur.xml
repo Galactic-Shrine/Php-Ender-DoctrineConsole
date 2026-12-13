@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">ہجرت عمل کی حمایت نہیں کی جاتی۔</text>
+  <text key="ender.doctrine.migration_connection_invalid">نقل‌مکانی کرنے والوں کے لئے کوئی فعال عمل نہیں ہے ۔</text>
+  <text key="ender.doctrine.migration_service_invalid">ہجرت کی خدمت بے مثال ہے۔</text>
+</translations>

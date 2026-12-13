@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "د مهاجرت د عمل د حمایت نه دی.",
+  "ender.doctrine.migration_connection_invalid": "د مهاجرتونو د غیر فعال فعالیت سره د مستقل اتصال اړتیا لري.",
+  "ender.doctrine.migration_service_invalid": "د مهاجرت د خدمت نه ده."
+}

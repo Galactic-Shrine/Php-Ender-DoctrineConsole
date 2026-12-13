@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "Migration Action ਨੂੰ ਸਹਾਇਕ ਨਹੀਂ ਹੈ.",
+  "ender.doctrine.migration_connection_invalid": "Migration ਦੀ ਲੋੜ ਹੈ ਹੁਣੇ ਹੀ ਸਹਾਇਤਾ ਦੇ ਨਾਲ ਸੰਪਰਕ ਕਰਨ ਲਈ ਕੋਈ ਸਹਾਇਤਾ ਦੀ ਲੋੜ ਹੈ.",
+  "ender.doctrine.migration_service_invalid": "Migration service ਨੂੰ ਉਪਲੱਬਧ ਨਹੀਂ ਹੈ."
+}

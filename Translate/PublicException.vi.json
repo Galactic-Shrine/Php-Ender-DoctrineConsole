@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "Hành động di cư không được hỗ trợ.",
+  "ender.doctrine.migration_connection_invalid": "Di dân cần một kết nối độc lập không hoạt động.",
+  "ender.doctrine.migration_service_invalid": "Dịch vụ di cư không có ở đây."
+}

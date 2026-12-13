@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">L’accion de l’immigracion es pas suportada.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Las migracions requèran una connexion independenta amb pas d&#x27;operacion activa.</text>
+  <text key="ender.doctrine.migration_service_invalid">Lo servici de migracion es pas disponible.</text>
+</translations>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Li pa ap apwopriye ak aksyon migrasyon.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Migrasyon bezwen yon koneksyon inonday ak pa operasyon aktiv.</text>
+  <text key="ender.doctrine.migration_service_invalid">sèvis migrasyon pa disponib.</text>
+</translations>

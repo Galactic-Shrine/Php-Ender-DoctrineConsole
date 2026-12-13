@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "मतगणनाको समर्थन नै हो ।",
+  "ender.doctrine.migration_connection_invalid": "निर्यातको आवश्यकता स्वतन्त्र कनेक्शन बिना सक्रिय गतिविधि छ।",
+  "ender.doctrine.migration_service_invalid": "यसलाई सेवा उपलब्ध छैन ।"
+}

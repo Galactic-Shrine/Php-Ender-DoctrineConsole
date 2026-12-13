@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">פעולת ההגירה אינה נתמכת.</text>
+  <text key="ender.doctrine.migration_connection_invalid">הגירה דורשת קשר עצמאי ללא פעולה פעילה.</text>
+  <text key="ender.doctrine.migration_service_invalid">שירות ההגירה אינו זמין.</text>
+</translations>

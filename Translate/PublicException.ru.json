@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "Меры по миграции не поддерживаются.",
+  "ender.doctrine.migration_connection_invalid": "Миграции требуют независимой связи без активной деятельности.",
+  "ender.doctrine.migration_service_invalid": "Миграционная служба отсутствует."
+}

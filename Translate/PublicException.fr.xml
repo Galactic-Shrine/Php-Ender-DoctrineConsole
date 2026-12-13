@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">L’action de migration n’est pas prise en charge.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Les migrations nécessitent une connexion indépendante sans opération active.</text>
+  <text key="ender.doctrine.migration_service_invalid">Le service de migration est indisponible.</text>
+</translations>

@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "Migracijos veiksmai neremiami.",
+  "ender.doctrine.migration_connection_invalid": "Migracijai būtinas nepriklausomas ryšys, be jokios aktyvios operacijos.",
+  "ender.doctrine.migration_service_invalid": "Migracijos paslauga neprieinama."
+}

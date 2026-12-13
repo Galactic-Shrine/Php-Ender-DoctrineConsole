@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Imikhiqizo Letihlobene</text>
+  <text key="ender.doctrine.migration_connection_invalid">Imigractions kufuneka ukunakekelwa ku-independent with no active operation.</text>
+  <text key="ender.doctrine.migration_service_invalid">Iwebhusayithi ye-Migration Service ayikho.</text>
+</translations>

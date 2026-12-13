@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "Մեկնաբանական գործունեությունը չի աջակցում.",
+  "ender.doctrine.migration_connection_invalid": "Աշխատանքը անհրաժեշտ է ինքնասպան հարաբերությունների հետ, ոչ մի գործունեության հետ:",
+  "ender.doctrine.migration_service_invalid": "Աշխատանքային ապահովագրություն չունի."
+}

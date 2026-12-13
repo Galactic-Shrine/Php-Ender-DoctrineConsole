@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "إجراء الترحيل غير مدعوم.",
+  "ender.doctrine.migration_connection_invalid": "وتقتضي الهجرة وجود صلة مستقلة مع عدم التشغيل الفعلي.",
+  "ender.doctrine.migration_service_invalid": "خدمة الترحيل غير متاحة."
+}

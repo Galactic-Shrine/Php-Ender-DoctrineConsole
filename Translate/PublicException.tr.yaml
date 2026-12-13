@@ -1,0 +1,3 @@
+ender.doctrine.migration_action_invalid: "Göç eylemi desteklenmez."
+ender.doctrine.migration_connection_invalid: "Göçler aktif bir operasyonla bağımsız bir bağlantı gerektirir."
+ender.doctrine.migration_service_invalid: "Göç servisi mevcut değildir."

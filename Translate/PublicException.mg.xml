@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Tsy voatery ny fiantraikany amin&#x27;ny fiantraikany.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Ny famindrana dia mila fifandraisana tsy miankina amin&#x27;ny tsy misy fiantraikany.</text>
+  <text key="ender.doctrine.migration_service_invalid">Tsy misy ny tolotra fananganana.</text>
+</translations>

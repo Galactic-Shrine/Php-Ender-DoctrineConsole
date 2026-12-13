@@ -1,0 +1,3 @@
+ender.doctrine.migration_action_invalid: "মাইগ্রেশন কর্ম সমর্থিত নয়।"
+ender.doctrine.migration_connection_invalid: "অভিবাসনের জন্য কোন সক্রিয় কাজ না করেই একটি স্বাধীন সংযোগ প্রয়োজন।"
+ender.doctrine.migration_service_invalid: "মাইগ্রেশন সার্ভিস উপলব্ধ নয় ।"

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Migrazio-ekintza ez dago onartuta.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Migrazioek konexio independentea behar dute eragiketa aktiborik gabe.</text>
+  <text key="ender.doctrine.migration_service_invalid">Migrazio-zerbitzua ez dago erabilgarri.</text>
+</translations>

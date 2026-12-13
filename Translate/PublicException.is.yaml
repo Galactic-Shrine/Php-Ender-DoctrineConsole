@@ -1,0 +1,3 @@
+ender.doctrine.migration_action_invalid: "Migrandi aðgerðir eru ekki stuðlaðir."
+ender.doctrine.migration_connection_invalid: "Migrar þurfa sjálfstætt tengsl með engum aktivum starfsemi."
+ender.doctrine.migration_service_invalid: "Migrarþjónustu er ekki til staðar."

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">ஆப்கானிஸ்தானுக்கு ஆதரவு கிடையாது.</text>
+  <text key="ender.doctrine.migration_connection_invalid">* விடைத்தாளில் தேர்வு எண், பெயர் அல்லது வேறு குறியீடு எழுதக் கூடாது.</text>
+  <text key="ender.doctrine.migration_service_invalid">இந்நிறுவனம் Migration Service இல்லாதது.</text>
+</translations>

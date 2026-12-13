@@ -1,0 +1,3 @@
+ender.doctrine.migration_action_invalid: "De migrasje aktie is noch net gefoan."
+ender.doctrine.migration_connection_invalid: "Migrasjes krekt in onafhante verbinding mei gjin aktive operaasje."
+ender.doctrine.migration_service_invalid: "De migrasjûging is noch oanbod."

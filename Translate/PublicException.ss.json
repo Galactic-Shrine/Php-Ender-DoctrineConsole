@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "Imikhiqizo Letihlobene",
+  "ender.doctrine.migration_connection_invalid": "Imigractions kufuneka ukunakekelwa ku-independent with no active operation.",
+  "ender.doctrine.migration_service_invalid": "Iwebhusayithi ye-Migration Service ayikho."
+}

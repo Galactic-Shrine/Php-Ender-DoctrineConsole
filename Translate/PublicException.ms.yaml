@@ -1,0 +1,3 @@
+ender.doctrine.migration_action_invalid: "Tindakan migrasi tidak disokong."
+ender.doctrine.migration_connection_invalid: "Migrasi membutuhkan koneksi independen tanpa operasi aktif."
+ender.doctrine.migration_service_invalid: "Layanan migrasi tidak tersedia."

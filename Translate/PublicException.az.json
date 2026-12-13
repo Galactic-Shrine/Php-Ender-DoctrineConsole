@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "Miqrasiya aksiyası dəstəklənir.",
+  "ender.doctrine.migration_connection_invalid": "Miqrasiyalar aktiv fəaliyyətlə müxtəlif bir bağlantısı edir.",
+  "ender.doctrine.migration_service_invalid": "Miqrasiya xidməti yoxdur."
+}

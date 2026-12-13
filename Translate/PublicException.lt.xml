@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Migracijos veiksmai neremiami.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Migracijai būtinas nepriklausomas ryšys, be jokios aktyvios operacijos.</text>
+  <text key="ender.doctrine.migration_service_invalid">Migracijos paslauga neprieinama.</text>
+</translations>

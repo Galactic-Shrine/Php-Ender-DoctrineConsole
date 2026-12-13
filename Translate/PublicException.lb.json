@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "Den Migrationsprozess gëtt net unterstützt.",
+  "ender.doctrine.migration_connection_invalid": "Migratioun erfordert e unabhängige Verbindung mat eng aktiv Operatioun.",
+  "ender.doctrine.migration_service_invalid": "D'Migration Service ass un verfügbar."
+}

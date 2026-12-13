@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="is" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.doctrine.migration_action_invalid" xml:space="preserve"><source>The migration action is not supported.</source><target>Migrandi aðgerðir eru ekki stuðlaðir.</target></trans-unit>
+      <trans-unit id="ender.doctrine.migration_connection_invalid" xml:space="preserve"><source>Migrations require an independent connection with no active operation.</source><target>Migrar þurfa sjálfstætt tengsl með engum aktivum starfsemi.</target></trans-unit>
+      <trans-unit id="ender.doctrine.migration_service_invalid" xml:space="preserve"><source>The migration service is unavailable.</source><target>Migrarþjónustu er ekki til staðar.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

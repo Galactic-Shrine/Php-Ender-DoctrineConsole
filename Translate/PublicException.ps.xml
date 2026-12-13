@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">د مهاجرت د عمل د حمایت نه دی.</text>
+  <text key="ender.doctrine.migration_connection_invalid">د مهاجرتونو د غیر فعال فعالیت سره د مستقل اتصال اړتیا لري.</text>
+  <text key="ender.doctrine.migration_service_invalid">د مهاجرت د خدمت نه ده.</text>
+</translations>

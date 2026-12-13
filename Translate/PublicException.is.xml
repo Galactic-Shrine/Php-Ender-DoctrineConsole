@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Migrandi aðgerðir eru ekki stuðlaðir.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Migrar þurfa sjálfstætt tengsl með engum aktivum starfsemi.</text>
+  <text key="ender.doctrine.migration_service_invalid">Migrarþjónustu er ekki til staðar.</text>
+</translations>

@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "Ma'aikace na migranti yana da ba.",
+  "ender.doctrine.migration_connection_invalid": "Migrations za a iya da wani samfurin da kuma da wani aktiv operation.",
+  "ender.doctrine.migration_service_invalid": "Migration Service ne mai kyau."
+}

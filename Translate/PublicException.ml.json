@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "ഇസ് ലാമിക പൗരകതയുടെ സഹായം ലഭ്യമല്ല.",
+  "ender.doctrine.migration_connection_invalid": "ഇലക്ട്രിക് സ്ട്രേലുകൾക്ക് ഒരു സ്വതന്ത്ര ബന്ധം ആവശ്യമാണ്, അർത്ഥമായ പ്രവർത്തനവും ഇല്ല.",
+  "ender.doctrine.migration_service_invalid": "ഇവിടത്തെ സംരക്ഷണ സേവനം ലഭ്യമല്ല."
+}

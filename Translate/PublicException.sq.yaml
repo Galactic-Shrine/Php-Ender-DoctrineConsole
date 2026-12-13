@@ -1,0 +1,3 @@
+ender.doctrine.migration_action_invalid: "Veprimi i migracionit nuk mbështetet."
+ender.doctrine.migration_connection_invalid: "Migrimet kërkojnë një lidhje të pavarur me asnjë operacion aktiv."
+ender.doctrine.migration_service_invalid: "Shërbimi i migracionit nuk është në dispozicion."

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Veprimi i migracionit nuk mbështetet.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Migrimet kërkojnë një lidhje të pavarur me asnjë operacion aktiv.</text>
+  <text key="ender.doctrine.migration_service_invalid">Shërbimi i migracionit nuk është në dispozicion.</text>
+</translations>

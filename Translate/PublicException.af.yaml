@@ -1,0 +1,3 @@
+ender.doctrine.migration_action_invalid: "Die migrasie is nie ondersteun nie."
+ender.doctrine.migration_connection_invalid: "Migrasie vereis 'n onafhanklike verbinding met geen aktiewe operasie."
+ender.doctrine.migration_service_invalid: "Die migrasie is nie beskikbaar nie."

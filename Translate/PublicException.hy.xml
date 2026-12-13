@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Մեկնաբանական գործունեությունը չի աջակցում.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Աշխատանքը անհրաժեշտ է ինքնասպան հարաբերությունների հետ, ոչ մի գործունեության հետ:</text>
+  <text key="ender.doctrine.migration_service_invalid">Աշխատանքային ապահովագրություն չունի.</text>
+</translations>

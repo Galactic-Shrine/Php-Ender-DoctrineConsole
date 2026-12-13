@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "La migrado ne estas apogita.",
+  "ender.doctrine.migration_connection_invalid": "Migradoj postulas sendependan ligon kun neniu aktiva operacio.",
+  "ender.doctrine.migration_service_invalid": "La migrado servo estas neatingebla."
+}

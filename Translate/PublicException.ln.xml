@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Momba ya migrato ya makolinhot.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Migrations na mahala na mahala na mahala na mahala na mahala na mahala na mahala.</text>
+  <text key="ender.doctrine.migration_service_invalid">Miso ya Misa ya Misa.</text>
+</translations>

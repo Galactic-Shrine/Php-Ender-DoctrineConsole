@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "Migrační akce není podporována.",
+  "ender.doctrine.migration_connection_invalid": "Migrace vyžadují nezávislé spojení bez aktivního provozu.",
+  "ender.doctrine.migration_service_invalid": "Migrační služba není k dispozici."
+}

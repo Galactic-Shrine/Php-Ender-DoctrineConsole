@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Migration Action ਨੂੰ ਸਹਾਇਕ ਨਹੀਂ ਹੈ.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Migration ਦੀ ਲੋੜ ਹੈ ਹੁਣੇ ਹੀ ਸਹਾਇਤਾ ਦੇ ਨਾਲ ਸੰਪਰਕ ਕਰਨ ਲਈ ਕੋਈ ਸਹਾਇਤਾ ਦੀ ਲੋੜ ਹੈ.</text>
+  <text key="ender.doctrine.migration_service_invalid">Migration service ਨੂੰ ਉਪਲੱਬਧ ਨਹੀਂ ਹੈ.</text>
+</translations>

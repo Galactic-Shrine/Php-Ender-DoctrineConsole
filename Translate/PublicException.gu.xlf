@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="gu" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.doctrine.migration_action_invalid" xml:space="preserve"><source>The migration action is not supported.</source><target>Migration Actionને પણ સલાહ આપવામાં આવે છે.</target></trans-unit>
+      <trans-unit id="ender.doctrine.migration_connection_invalid" xml:space="preserve"><source>Migrations require an independent connection with no active operation.</source><target>જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો કે, જો</target></trans-unit>
+      <trans-unit id="ender.doctrine.migration_service_invalid" xml:space="preserve"><source>The migration service is unavailable.</source><target>Migration Service એસબીઆઈ દ્વારા કરવામાં આવે છે.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

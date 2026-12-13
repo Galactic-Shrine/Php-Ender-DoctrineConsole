@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Göç eylemi desteklenmez.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Göçler aktif bir operasyonla bağımsız bir bağlantı gerektirir.</text>
+  <text key="ender.doctrine.migration_service_invalid">Göç servisi mevcut değildir.</text>
+</translations>

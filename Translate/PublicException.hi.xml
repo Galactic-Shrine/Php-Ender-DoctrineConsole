@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">माइग्रेशन एक्शन समर्थित नहीं है।</text>
+  <text key="ender.doctrine.migration_connection_invalid">माइग्रेशन को कोई सक्रिय संचालन के साथ स्वतंत्र कनेक्शन की आवश्यकता नहीं होती है।</text>
+  <text key="ender.doctrine.migration_service_invalid">प्रवासन सेवा उपलब्ध नहीं है।</text>
+</translations>

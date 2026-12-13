@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "Aksi migrasional ora ditindakake.",
+  "ender.doctrine.migration_connection_invalid": "Migrasi perlu sambungan independen lan tanpa operasi aktif.",
+  "ender.doctrine.migration_service_invalid": "Layanan Migrasi ora ora bisa diakses."
+}

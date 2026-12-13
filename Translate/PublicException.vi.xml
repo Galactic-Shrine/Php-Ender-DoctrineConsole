@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Hành động di cư không được hỗ trợ.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Di dân cần một kết nối độc lập không hoạt động.</text>
+  <text key="ender.doctrine.migration_service_invalid">Dịch vụ di cư không có ở đây.</text>
+</translations>

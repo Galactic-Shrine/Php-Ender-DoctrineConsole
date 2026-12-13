@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Mae&#x27;r ffatri migratori yn cael ei ffatri.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Mae migratori yn cael ei ddefnyddio yn un o&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil o&#x27;r ffeil.</text>
+  <text key="ender.doctrine.migration_service_invalid">Mae&#x27;r gwasanaeth migratori yn cael ei ddefnyddio.</text>
+</translations>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Migrácia nie je podporovaná.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Migrácia si vyžaduje nezávislé spojenie bez aktívnej operácie.</text>
+  <text key="ender.doctrine.migration_service_invalid">Migračná služba nie je dostupná.</text>
+</translations>

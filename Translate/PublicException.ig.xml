@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Ọ bụrụ na ị na-eme ka migratory akụkụ, ị na-eme ka migratory akụkụ.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Ọ bụrụ na ndị na-egosi na-agbanwe, ọ bụrụ na ndị na-egosi na-agbanwe, ọ bụrụ na ndị na-egosi na-agbanwe, ọ bụrụ na ndị na-egosi na-egosi na-egosi na-egosi.</text>
+  <text key="ender.doctrine.migration_service_invalid">Ọzọkwa, Migration Service bụghị na-ekwu.</text>
+</translations>

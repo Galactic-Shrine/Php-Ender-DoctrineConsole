@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "마이그레이션 활동은 지원되지 않습니다.",
+  "ender.doctrine.migration_connection_invalid": "Migrations는 활성 작동 없이 독립적 인 연결이 필요합니다.",
+  "ender.doctrine.migration_service_invalid": "이주 서비스는 사용할 수 없습니다."
+}

@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "ការធ្វើដំណើរការអ៊ីនធឺណិតមិនត្រូវបានគាំទ្រ។",
+  "ender.doctrine.migration_connection_invalid": "ការធ្វើដំណើរតម្រូវការមានការរក្សាទុកដោយផ្ទាល់ខ្លួនដោយមិនមានការរក្សាទុកដោយផ្ទាល់ខ្លួន។",
+  "ender.doctrine.migration_service_invalid": "ការធ្វើដំណើរសេវាកម្មមិនអាចរកបាន។"
+}

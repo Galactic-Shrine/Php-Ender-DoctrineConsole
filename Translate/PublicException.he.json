@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "פעולת ההגירה אינה נתמכת.",
+  "ender.doctrine.migration_connection_invalid": "הגירה דורשת קשר עצמאי ללא פעולה פעילה.",
+  "ender.doctrine.migration_service_invalid": "שירות ההגירה אינו זמין."
+}

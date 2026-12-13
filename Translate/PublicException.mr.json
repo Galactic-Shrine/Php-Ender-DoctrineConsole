@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "या प्रवासन पद्धतीचा समर्थन नाही.",
+  "ender.doctrine.migration_connection_invalid": "प्रवास एक स्वतंत्र कनेक्शन आवश्यक आहे आणि सक्रिय ऑपरेशन नाही.",
+  "ender.doctrine.migration_service_invalid": "प्रवास सेवा उपलब्ध नाही."
+}

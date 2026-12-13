@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Ti imigrasian ket isu ti imigrasian.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Imigrasion ket nagturo iti Independent Connection, ket ti agturo ket ti agturo.</text>
+  <text key="ender.doctrine.migration_service_invalid">Agbiruk iti Migration Service.</text>
+</translations>

@@ -1,0 +1,3 @@
+ender.doctrine.migration_action_invalid: "Миграцијска акција није подржана."
+ender.doctrine.migration_connection_invalid: "Миграције захтевају независну везу без активне операције."
+ender.doctrine.migration_service_invalid: "Миграцијска услуга није доступна."

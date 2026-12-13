@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ml" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.doctrine.migration_action_invalid" xml:space="preserve"><source>The migration action is not supported.</source><target>ഇസ് ലാമിക പൗരകതയുടെ സഹായം ലഭ്യമല്ല.</target></trans-unit>
+      <trans-unit id="ender.doctrine.migration_connection_invalid" xml:space="preserve"><source>Migrations require an independent connection with no active operation.</source><target>ഇലക്ട്രിക് സ്ട്രേലുകൾക്ക് ഒരു സ്വതന്ത്ര ബന്ധം ആവശ്യമാണ്, അർത്ഥമായ പ്രവർത്തനവും ഇല്ല.</target></trans-unit>
+      <trans-unit id="ender.doctrine.migration_service_invalid" xml:space="preserve"><source>The migration service is unavailable.</source><target>ഇവിടത്തെ സംരക്ഷണ സേവനം ലഭ്യമല്ല.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

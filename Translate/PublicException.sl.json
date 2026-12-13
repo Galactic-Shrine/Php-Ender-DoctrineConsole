@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "Ukrepi za migracije niso podprti.",
+  "ender.doctrine.migration_connection_invalid": "Migracije zahtevajo neodvisno povezavo brez aktivne operacije.",
+  "ender.doctrine.migration_service_invalid": "Selitvena služba ni na voljo."
+}

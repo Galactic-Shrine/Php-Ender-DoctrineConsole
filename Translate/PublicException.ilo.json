@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "Ti imigrasian ket isu ti imigrasian.",
+  "ender.doctrine.migration_connection_invalid": "Imigrasion ket nagturo iti Independent Connection, ket ti agturo ket ti agturo.",
+  "ender.doctrine.migration_service_invalid": "Agbiruk iti Migration Service."
+}

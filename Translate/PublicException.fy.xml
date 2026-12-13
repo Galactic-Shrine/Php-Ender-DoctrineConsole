@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">De migrasje aktie is noch net gefoan.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Migrasjes krekt in onafhante verbinding mei gjin aktive operaasje.</text>
+  <text key="ender.doctrine.migration_service_invalid">De migrasjûging is noch oanbod.</text>
+</translations>

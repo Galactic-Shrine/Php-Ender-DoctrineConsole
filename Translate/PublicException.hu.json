@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "A migrációs fellépést nem támogatják.",
+  "ender.doctrine.migration_connection_invalid": "A bevándorláshoz független kapcsolat szükséges, aktív működés nélkül.",
+  "ender.doctrine.migration_service_invalid": "Az átállási szolgáltatás nem elérhető."
+}

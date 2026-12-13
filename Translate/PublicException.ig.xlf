@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ig" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.doctrine.migration_action_invalid" xml:space="preserve"><source>The migration action is not supported.</source><target>Ọ bụrụ na ị na-eme ka migratory akụkụ, ị na-eme ka migratory akụkụ.</target></trans-unit>
+      <trans-unit id="ender.doctrine.migration_connection_invalid" xml:space="preserve"><source>Migrations require an independent connection with no active operation.</source><target>Ọ bụrụ na ndị na-egosi na-agbanwe, ọ bụrụ na ndị na-egosi na-agbanwe, ọ bụrụ na ndị na-egosi na-agbanwe, ọ bụrụ na ndị na-egosi na-egosi na-egosi na-egosi.</target></trans-unit>
+      <trans-unit id="ender.doctrine.migration_service_invalid" xml:space="preserve"><source>The migration service is unavailable.</source><target>Ọzọkwa, Migration Service bụghị na-ekwu.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

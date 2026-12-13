@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Den Migrationsprozess gëtt net unterstützt.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Migratioun erfordert e unabhängige Verbindung mat eng aktiv Operatioun.</text>
+  <text key="ender.doctrine.migration_service_invalid">D&#x27;Migration Service ass un verfügbar.</text>
+</translations>

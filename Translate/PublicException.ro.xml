@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Acțiunea privind migrația nu este sprijinită.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Migrațiile necesită o conexiune independentă cu nicio operațiune activă.</text>
+  <text key="ender.doctrine.migration_service_invalid">Serviciul de migraţie nu este disponibil.</text>
+</translations>

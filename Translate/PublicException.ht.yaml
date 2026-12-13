@@ -1,0 +1,3 @@
+ender.doctrine.migration_action_invalid: "Li pa ap apwopriye ak aksyon migrasyon."
+ender.doctrine.migration_connection_invalid: "Migrasyon bezwen yon koneksyon inonday ak pa operasyon aktiv."
+ender.doctrine.migration_service_invalid: "sèvis migrasyon pa disponib."

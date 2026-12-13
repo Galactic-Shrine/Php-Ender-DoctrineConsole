@@ -1,0 +1,3 @@
+ender.doctrine.migration_action_invalid: "Миграцийн үйл явц нь дэмждэггүй."
+ender.doctrine.migration_connection_invalid: "Миграцийн нь ямар ч активны үйл ажиллагаа нь независим холболт хэрэгтэй."
+ender.doctrine.migration_service_invalid: "Миграцийн үйлчилгээ нь үнэгүй байдаг."

@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "Aksi migrasional teu disimpen.",
+  "ender.doctrine.migration_connection_invalid": "Migrasi kudu sambungan independen jeung teu operasi aktif.",
+  "ender.doctrine.migration_service_invalid": "Ngeunaan jasa migrasi."
+}

@@ -1,0 +1,3 @@
+ender.doctrine.migration_action_invalid: "Migrazio-ekintza ez dago onartuta."
+ender.doctrine.migration_connection_invalid: "Migrazioek konexio independentea behar dute eragiketa aktiborik gabe."
+ender.doctrine.migration_service_invalid: "Migrazio-zerbitzua ez dago erabilgarri."

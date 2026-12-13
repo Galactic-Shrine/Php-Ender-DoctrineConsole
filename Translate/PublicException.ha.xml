@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Ma&#x27;aikace na migranti yana da ba.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Migrations za a iya da wani samfurin da kuma da wani aktiv operation.</text>
+  <text key="ender.doctrine.migration_service_invalid">Migration Service ne mai kyau.</text>
+</translations>

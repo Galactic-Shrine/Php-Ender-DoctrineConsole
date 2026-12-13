@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">移行アクションはサポートされていません。</text>
+  <text key="ender.doctrine.migration_connection_invalid">移行には、アクティブな操作なしで独立した接続が必要です。</text>
+  <text key="ender.doctrine.migration_service_invalid">移行サービスは利用できません。</text>
+</translations>

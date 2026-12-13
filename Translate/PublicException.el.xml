@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Η μεταναστευτική δράση δεν υποστηρίζεται.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Οι μεταναστεύσεις απαιτούν μια ανεξάρτητη σύνδεση με καμία ενεργό επιχείρηση.</text>
+  <text key="ender.doctrine.migration_service_invalid">Η υπηρεσία μετανάστευσης δεν είναι διαθέσιμη.</text>
+</translations>

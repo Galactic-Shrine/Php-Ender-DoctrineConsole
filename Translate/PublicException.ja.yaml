@@ -1,0 +1,3 @@
+ender.doctrine.migration_action_invalid: "移行アクションはサポートされていません。"
+ender.doctrine.migration_connection_invalid: "移行には、アクティブな操作なしで独立した接続が必要です。"
+ender.doctrine.migration_service_invalid: "移行サービスは利用できません。"

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Migration action.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Migrations yii yii yii yii yii yii</text>
+  <text key="ender.doctrine.migration_service_invalid">Migration Service bi bi bi bi bi bi bi</text>
+</translations>

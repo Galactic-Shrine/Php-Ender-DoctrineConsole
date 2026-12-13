@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Ang pagkilos ng pandarayuhan ay hindi suportado.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Ang mga pandarayuhan ay nangangailangan ng independiyenteng koneksiyon na walang aktibong operasyon.</text>
+  <text key="ender.doctrine.migration_service_invalid">Ang paglilingkod sa pandarayuhan ay hindi makuha.</text>
+</translations>

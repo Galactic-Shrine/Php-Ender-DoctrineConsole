@@ -1,0 +1,3 @@
+ender.doctrine.migration_action_invalid: "Migrasi aktivizmi isnadi."
+ender.doctrine.migration_connection_invalid: "Migrasi, aktiv aktivizmi olmadan bağsız bir bağlantı gerektirir."
+ender.doctrine.migration_service_invalid: "Migrasi servisimiz yetimdir."

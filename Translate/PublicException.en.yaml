@@ -1,0 +1,3 @@
+ender.doctrine.migration_action_invalid: "The migration action is not supported."
+ender.doctrine.migration_connection_invalid: "Migrations require an independent connection with no active operation."
+ender.doctrine.migration_service_invalid: "The migration service is unavailable."

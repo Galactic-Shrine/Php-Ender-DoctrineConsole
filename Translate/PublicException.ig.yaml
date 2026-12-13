@@ -1,0 +1,3 @@
+ender.doctrine.migration_action_invalid: "Ọ bụrụ na ị na-eme ka migratory akụkụ, ị na-eme ka migratory akụkụ."
+ender.doctrine.migration_connection_invalid: "Ọ bụrụ na ndị na-egosi na-agbanwe, ọ bụrụ na ndị na-egosi na-agbanwe, ọ bụrụ na ndị na-egosi na-agbanwe, ọ bụrụ na ndị na-egosi na-egosi na-egosi na-egosi."
+ender.doctrine.migration_service_invalid: "Ọzọkwa, Migration Service bụghị na-ekwu."

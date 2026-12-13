@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Миграцијата не е поддржана.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Миграцијата бара независна поврзаност без активна операција.</text>
+  <text key="ender.doctrine.migration_service_invalid">Миграцијата не е достапна.</text>
+</translations>

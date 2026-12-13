@@ -2,6 +2,7 @@
 declare(strict_types=1);
 namespace GalacticShrine\Ender\DoctrineConsole;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use Doctrine\Migrations\DependencyFactory;
 use Doctrine\Migrations\MigratorConfiguration;
 use GalacticShrine\Ender\Console\Command\InputCommandInterface;
@@ -14,7 +15,10 @@ final readonly class MigrationCommand implements InputCommandInterface
     public function __construct(private string $Action, private \Closure $CreateFactory)
     {
         if (!in_array($Action, ['status', 'plan', 'migrate'], true)) {
-            throw new \InvalidArgumentException('Unknown migration command action.');
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('Unknown migration command action.'),
+                'ender.doctrine.migration_action_invalid',
+            );
         }
     }
 
@@ -52,7 +56,10 @@ final readonly class MigrationCommand implements InputCommandInterface
 
         $Factory = ($this->CreateFactory)();
         if (!$Factory instanceof DependencyFactory) {
-            throw new \UnexpectedValueException('The migration factory callback must return a DependencyFactory.');
+            throw ExceptionMessages::Attach(
+                new \UnexpectedValueException('The migration factory callback must return a DependencyFactory.'),
+                'ender.doctrine.migration_service_invalid',
+            );
         }
         $Available = $Factory->getMigrationPlanCalculator()->getMigrations();
         $Executed = $Factory->getMetadataStorage()->getExecutedMigrations();
@@ -88,12 +95,18 @@ final readonly class MigrationCommand implements InputCommandInterface
 
         $Connection = $Factory->getConnection();
         if (!$Connection->isAutoCommit() || $Connection->isTransactionActive()) {
-            throw new \LogicException('Use a dedicated autocommit connection without an active transaction.');
+            throw ExceptionMessages::Attach(
+                new \LogicException('Use a dedicated autocommit connection without an active transaction.'),
+                'ender.doctrine.migration_connection_invalid',
+            );
         }
         $Native = $Connection->getNativeConnection();
         if ($Native instanceof \PDO && ($Native->inTransaction()
             || ($Native->getAttribute(\PDO::ATTR_DRIVER_NAME) === 'mysql' && !$Native->getAttribute(\PDO::ATTR_AUTOCOMMIT)))) {
-            throw new \LogicException('Use a dedicated autocommit PDO connection without an active transaction.');
+            throw ExceptionMessages::Attach(
+                new \LogicException('Use a dedicated autocommit PDO connection without an active transaction.'),
+                'ender.doctrine.migration_connection_invalid',
+            );
         }
         $Factory->getMetadataStorage()->ensureInitialized();
         $Configuration = (new MigratorConfiguration())

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">אין די מיגענטיזענטיזענטיזענטיזענטיז.</text>
+  <text key="ender.doctrine.migration_connection_invalid">די מיגאַנס זקוק צו אַ נייַע קשר מיט אין פעיל פעולת.</text>
+  <text key="ender.doctrine.migration_service_invalid">אין די מיגאַנסע שירות.</text>
+</translations>

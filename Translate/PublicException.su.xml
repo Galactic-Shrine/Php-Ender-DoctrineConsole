@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Aksi migrasional teu disimpen.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Migrasi kudu sambungan independen jeung teu operasi aktif.</text>
+  <text key="ender.doctrine.migration_service_invalid">Ngeunaan jasa migrasi.</text>
+</translations>

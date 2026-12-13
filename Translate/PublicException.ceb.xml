@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Ang pag-awan sa pag-awan mao ang pag-awan sa pag-awan sa pag-awan.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Ang mga migrasyon nagkakaiban sa usa ka koneksyon ug wala nga aktivasyon.</text>
+  <text key="ender.doctrine.migration_service_invalid">Ang serbisyo sa pag-immigration mao ang wala.</text>
+</translations>

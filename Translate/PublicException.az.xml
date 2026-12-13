@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Miqrasiya aksiyası dəstəklənir.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Miqrasiyalar aktiv fəaliyyətlə müxtəlif bir bağlantısı edir.</text>
+  <text key="ender.doctrine.migration_service_invalid">Miqrasiya xidməti yoxdur.</text>
+</translations>

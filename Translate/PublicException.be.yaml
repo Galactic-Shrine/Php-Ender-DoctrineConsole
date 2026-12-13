@@ -1,0 +1,3 @@
+ender.doctrine.migration_action_invalid: "Міграцыйная кампанія не падтрымліваецца."
+ender.doctrine.migration_connection_invalid: "Міграцыі патрабуюць незалежнага злучэння без актыўнага аперацыі."
+ender.doctrine.migration_service_invalid: "Міграцыя не даступная."

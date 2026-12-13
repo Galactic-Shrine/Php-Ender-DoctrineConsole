@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">A migrációs fellépést nem támogatják.</text>
+  <text key="ender.doctrine.migration_connection_invalid">A bevándorláshoz független kapcsolat szükséges, aktív működés nélkül.</text>
+  <text key="ender.doctrine.migration_service_invalid">Az átállási szolgáltatás nem elérhető.</text>
+</translations>

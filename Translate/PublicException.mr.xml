@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">या प्रवासन पद्धतीचा समर्थन नाही.</text>
+  <text key="ender.doctrine.migration_connection_invalid">प्रवास एक स्वतंत्र कनेक्शन आवश्यक आहे आणि सक्रिय ऑपरेशन नाही.</text>
+  <text key="ender.doctrine.migration_service_invalid">प्रवास सेवा उपलब्ध नाही.</text>
+</translations>

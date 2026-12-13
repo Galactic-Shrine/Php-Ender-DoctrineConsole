@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "Acțiunea privind migrația nu este sprijinită.",
+  "ender.doctrine.migration_connection_invalid": "Migrațiile necesită o conexiune independentă cu nicio operațiune activă.",
+  "ender.doctrine.migration_service_invalid": "Serviciul de migraţie nu este disponibil."
+}

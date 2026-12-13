@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Migration Action არ არის განხორციელებული.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Migrations requires an independent connection with no active operation (კონკურსები, მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური მობილური)</text>
+  <text key="ender.doctrine.migration_service_invalid">Migration Service არ არის გამოყენებული.</text>
+</translations>

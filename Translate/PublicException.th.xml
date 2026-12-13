@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">ยังไม่รองรับการกระทําการอพยพ</text>
+  <text key="ender.doctrine.migration_connection_invalid">การปรับเทียบข้อมูลต้องการการเชื่อมต่ออิสระโดยไม่มีปฏิบัติการใด ๆ</text>
+  <text key="ender.doctrine.migration_service_invalid">บริการย้ายถิ่นไม่ว่าง</text>
+</translations>

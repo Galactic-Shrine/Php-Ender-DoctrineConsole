@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="km" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.doctrine.migration_action_invalid" xml:space="preserve"><source>The migration action is not supported.</source><target>ការធ្វើដំណើរការអ៊ីនធឺណិតមិនត្រូវបានគាំទ្រ។</target></trans-unit>
+      <trans-unit id="ender.doctrine.migration_connection_invalid" xml:space="preserve"><source>Migrations require an independent connection with no active operation.</source><target>ការធ្វើដំណើរតម្រូវការមានការរក្សាទុកដោយផ្ទាល់ខ្លួនដោយមិនមានការរក្សាទុកដោយផ្ទាល់ខ្លួន។</target></trans-unit>
+      <trans-unit id="ender.doctrine.migration_service_invalid" xml:space="preserve"><source>The migration service is unavailable.</source><target>ការធ្វើដំណើរសេវាកម្មមិនអាចរកបាន។</target></trans-unit>
+    </body>
+  </file>
+</xliff>

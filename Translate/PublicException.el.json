@@ -1,0 +1,5 @@
+{
+  "ender.doctrine.migration_action_invalid": "Η μεταναστευτική δράση δεν υποστηρίζεται.",
+  "ender.doctrine.migration_connection_invalid": "Οι μεταναστεύσεις απαιτούν μια ανεξάρτητη σύνδεση με καμία ενεργό επιχείρηση.",
+  "ender.doctrine.migration_service_invalid": "Η υπηρεσία μετανάστευσης δεν είναι διαθέσιμη."
+}

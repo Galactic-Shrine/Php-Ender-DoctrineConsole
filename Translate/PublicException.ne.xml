@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">मतगणनाको समर्थन नै हो ।</text>
+  <text key="ender.doctrine.migration_connection_invalid">निर्यातको आवश्यकता स्वतन्त्र कनेक्शन बिना सक्रिय गतिविधि छ।</text>
+  <text key="ender.doctrine.migration_service_invalid">यसलाई सेवा उपलब्ध छैन ।</text>
+</translations>

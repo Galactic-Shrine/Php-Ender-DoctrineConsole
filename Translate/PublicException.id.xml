@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">Aksi migrasi tidak didukung.</text>
+  <text key="ender.doctrine.migration_connection_invalid">Migrasi memerlukan koneksi independen tanpa operasi aktif.</text>
+  <text key="ender.doctrine.migration_service_invalid">Layanan migrasi tidak tersedia.</text>
+</translations>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_action_invalid">مهاجرن جي عمل جي مدد نه ڪئي وئي.</text>
+  <text key="ender.doctrine.migration_connection_invalid">مهاجرن کي مستقل رابط جي ضرورت آهي ۽ فعال عمل نه آهي.</text>
+  <text key="ender.doctrine.migration_service_invalid">مهاجرن جي خدمت نه آهي.</text>
+</translations>
