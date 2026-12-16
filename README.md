@@ -1,38 +1,40 @@
-# Ender Doctrine Console — alpha.14
+<p align="center"><img src=".github/Images/EnderFramework.png" width="420" alt="Bannière Ender Framework, lettrage argenté et orbite violette" /></p>
 
-Package optionnel **ender/doctrine-console**, séparé de la console native et des services Doctrine Migrations. Il nécessite ender/console et ender/doctrine-migrations. L'ORM reste optionnel.
+<h1 align="center"><img src=".github/Images/Favicon.png" width="36" height="36" align="middle" alt="Emblème violet d’Ender Framework" /> Galactic Shrine Ender Doctrine Console</h1>
 
-## Enregistrement
+<p align="center"><strong>Nom court</strong> Ender Doctrine Console<br />
+<strong>Acronyme</strong> G.S.E.D.C.<br />
+<strong>Langage</strong> PHP 8.4 minimum<br />
+<strong>Dépôt</strong> Php-Ender-DoctrineConsole<br />
+<strong>Paquet Composer</strong> ender/doctrine-console</p>
 
-    use GalacticShrine\Ender\Console\Application;
-    use GalacticShrine\Ender\DoctrineConsole\MigrationsCommands;
-    use GalacticShrine\Ender\DoctrineMigrations\MigrationsFactory;
+<p align="center"><a href="README.en.md">English</a> | <strong>Français</strong></p>
 
-    $Application = new Application();
-    MigrationsCommands::Register($Application, static fn () =>
-        MigrationsFactory::FromConnection($Connection, ['App\Migrations' => $Directory])
-    );
+<p align="center">
+  <img src="https://img.shields.io/badge/Statut-Alpha-805500?style=flat-square" alt="Statut · Alpha" />
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/Licence-BSD--3--Clause-21604A?style=flat-square" alt="Licence · BSD-3-Clause" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:START -->
+  <a href="#contributeurs"><img src="https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square" alt="All Contributors" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:END -->
+</p>
 
-Le callback doit retourner une **nouvelle DependencyFactory à chaque invocation**, même si la connexion est réutilisée. Les plans et migrations Doctrine ne se réutilisent pas après exécution. L'enregistrement des commandes et l'aide n'appellent pas ce callback.
+<p align="center">Ender Doctrine Console intègre la gestion des migrations Doctrine à la console d’Ender. Les projets qui utilisent Doctrine DBAL peuvent suivre et appliquer leurs migrations. Avec Doctrine ORM, ils peuvent aussi comparer les entités au schéma existant et préparer une migration à relire avant toute modification de la base. <strong>Ce projet est en version alpha et n’est pas destiné à la production.</strong></p>
 
-## Commandes
+<h2 align="center"><a name="contributeurs"></a>Contributeurs</h2>
 
-- **migrations:status** : migrations disponibles, exécutées, en attente et exécutées devenues introuvables.
-- **migrations:plan --target=latest** : ordre et sens des migrations jusqu'à la cible, sans appeler up/down.
-- **migrations:migrate --target=latest --execute** : initialise explicitement les métadonnées si nécessaire, puis exécute le plan.
-- **migrations:plan --target=0** : inspecte les étapes de descente.
-- **migrations:migrate --target=0 --execute** : exécute les descentes ; les éventuelles suppressions de données dépendent du code des migrations.
+<!-- ALL-CONTRIBUTORS-LIST:START -->
+<table align="center">
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4&amp;s=80" width="80" alt=""/><br/><strong>GS Kizuna</strong></a><br/>
+        <a href="https://github.com/Galactic-Shrine/Php-Ender-DoctrineConsole/commits?author=GsKizuna" title="Code">💻 Code</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<!-- ALL-CONTRIBUTORS-LIST:END -->
 
-La cible peut aussi être une version pleinement qualifiée ou un alias Doctrine. Utiliser la syntaxe **--target=valeur**. Les arguments positionnels et options inconnues sont refusés. Le drapeau d'exécution doit être exactement **--execute** ; **--execute=false** est refusé.
+<h2 align="center">Licence</h2>
 
-Codes retour : **0** succès ou rien à exécuter, **2** usage invalide ou migrations exécutées introuvables, **1** exception capturée par Application. Configurer ErrorLogger sur Application pour les diagnostics privés ; la sortie publique conserve le message générique de la console.
-
-## Comportement et limites
-
-Status et plan ne créent pas la table de suivi et n'exécutent pas les méthodes up/down. Le callback, la connexion et les constructeurs de migrations sont du code applicatif de confiance ; ouvrir une base SQLite fichier peut créer son fichier. Plan affiche des étapes, pas un aperçu SQL. Le dry-run SQL et la synchronisation d'anciennes métadonnées restent disponibles dans la CLI Doctrine native.
-
-Utiliser une connexion dédiée en autocommit, sans transaction DBAL ou PDO active. Le pont refuse une exécution qui pourrait valider une transaction externe. Si des migrations déjà exécutées sont absentes des dossiers configurés, restaurer leurs fichiers avant de planifier ou exécuter.
-
-Les migrations de schéma Ender héritent de SchemaMigration : rollback transactionnel SQLite testé ; les DDL MySQL valident implicitement et peuvent laisser un état partiel en cas d'échec. Aucun verrou distribué n'est fourni : sérialiser les migrations dans le processus de déploiement.
-
-[Démo console](<../『Aide』 Demo/Php-Ender-DemoSQLite/README.md>). Les tests couvrent aide sans exécution, validation des arguments, status/plan sans DDL, montées/descentes répétées, échec SQLite, transactions externes et MySQL réel.
+<p align="center"><a href="LICENSE.md">BSD-3-Clause</a> © 2026 ⋞Galactic-Shrine⋟</p>
